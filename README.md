@@ -27,6 +27,11 @@ Find yourself in the middle of a coffee shop.
 
 A number of different styles of music and background noises designed to help you concentrate.  They include timed sessions if you want to use it for the pomodoro technique too.  They claim scientific basis for their music choices.  It's a paid service and costs $99 for a year or $149 for two years.
 
+## Meditation room
+> https://meditate.humansize.de/
+
+Spatial background soundscapes in the browser where you place and resize sounds like rain, café noise, and brown noise.
+
 ## MyNoise.net
 > http://www.mynoise.net
 
